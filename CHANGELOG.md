@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.1](https://github.com/nullplatform/services-postgresql-flexible-server/compare/v1.3.0...v1.3.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update dependency opentofu/opentofu to v1.13.11 ([#38](https://github.com/nullplatform/services-postgresql-flexible-server/issues/38)) ([36e3c21](https://github.com/nullplatform/services-postgresql-flexible-server/commit/36e3c218529b2402e7fb8fa9d8cc1d06e92b73c4))
+
 ## [1.3.0](https://github.com/nullplatform/services-postgresql-flexible-server/compare/v1.2.2...v1.3.0) (2026-11-19)
 
 
