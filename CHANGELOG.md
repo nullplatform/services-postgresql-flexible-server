@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.2](https://github.com/nullplatform/services-postgresql-flexible-server/compare/v1.3.1...v1.3.2) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** bump nullplatform/scopes/worker-bridge from 2.0.7 to 2.0.9 ([#39](https://github.com/nullplatform/services-postgresql-flexible-server/issues/39)) ([92520b3](https://github.com/nullplatform/services-postgresql-flexible-server/commit/92520b34a1a0bf0a4c88132d5b1177f358d9e84f))
+
 ## [1.3.1](https://github.com/nullplatform/services-postgresql-flexible-server/compare/v1.3.0...v1.3.1) (2026-12-09)
 
 
